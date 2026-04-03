@@ -1,0 +1,136 @@
+/*Univarsal*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*common class*/
+.container {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    display: block;
+    width: 80px;
+}
+p{
+    font-size: 18px;
+    font-weight: 200;
+    line-height: 1.5;
+}
+
+/* navbar */
+.navbar-nav .nav-item .nav-link {
+    position: relative;
+    font-weight: 500;
+    padding: 8px 15px;
+}
+
+/* sliding underline */
+.navbar-nav .nav-item .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: #198754;
+    transition: width 0.4s ease;
+}
+
+/* hover animation */
+.navbar-nav .nav-item .nav-link:hover::after {
+    width: 100%;
+}
+
+/* banner */
+.banner {
+    background: url(../image/banner.jpg)no-repeat;
+    background-position: center;
+    min-height: 80vh;
+    background-size: cover;
+}
+
+.banner h1 {
+    color: rgb(5, 164, 204);
+}
+
+/* service section */
+.service-card {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    background-color: #05c2c9;
+    color: white;
+}
+
+/* second banner */
+.banner-second {
+    background: url(../image/Second_banner.jpg)no-repeat;
+    background-position: center;
+    min-height: 80vh;
+    background-size: cover;
+}
+
+/* swiper */
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    background-color:#05c2c9;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.pic{
+    height: 350px !important;
+    width: 500px !important;
+}
+
+/* footer */
+.footer{
+    background: rgb(243, 238, 238);
+}
+.ol,
+ul {
+    padding-left: 0px;
+}

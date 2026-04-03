@@ -1,0 +1,66 @@
+/*Univarsal*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*common class*/
+.container {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    display: block;
+    width: 80px;
+}
+
+/* navbar */
+.navbar-nav .nav-item .nav-link {
+    position: relative;
+    font-weight: 500;
+    padding: 8px 15px;
+}
+
+/* sliding underline */
+.navbar-nav .nav-item .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: #198754;
+    transition: width 0.4s ease;
+}
+
+/* hover animation */
+.navbar-nav .nav-item .nav-link:hover::after {
+    width: 100%;
+}
+
+ .contact-card:hover {
+      transform: translateY(-8px);
+      transition: 0.3s;
+    }
